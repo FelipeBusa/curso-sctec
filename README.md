@@ -40,7 +40,16 @@ Atualmente, aprofundando os conhecimentos em Python, SQL, Análise de Dados e Bu
 
 **Felipe Busarello**  
 Estudante de Análise de Dados com Python  
+
+**Trilha Carreira Tech**  
+[SCTEC](https://sctec.scti.sc.gov.br/)  
+📍 Joinville - SC - Brasil  
+
 Professores:  
-- [Claudio Ferreira Neves](https://github.com/cfneves) - [SCTEC](https://sctec.scti.sc.gov.br/)  
-- Luana Pereira - [SCTEC](https://sctec.scti.sc.gov.br/)  
-- 📍 Joinville - SC - Brasil  
+**Claudio Ferreira Neves**  
+[GitHub](https://github.com/cfneves)  
+[LinkdIn](https://www.linkedin.com/in/claudio-f-neves/)  
+
+**Luana Pereira**  
+[GitHub](https://github.com/luanap-edu)  
+[LinkdIn](https://www.linkedin.com/in/luana-pereiraa/)  
